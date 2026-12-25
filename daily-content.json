@@ -1,4 +1,25 @@
 {
   "schemaVersion": 1,
-  "devotionals": []
+  "devotionals": [
+    {
+      "date": "2026-12-25",
+      "title": "Be Strong",
+      "reference": "Joshua 1:9 (KJV)",
+      "verse": "Be strong and of a good courage; be not afraid, neither be thou dismayed: for the LORD thy God is with thee whithersoever thou goest.",
+      "reflection": "This Christmas, remember that you don't have to face life's challenges alone. God is with you. Take the next step with courage, even when the path is uncertain.",
+      "prayer": "Lord, thank You for Your presence. Give me courage and strength to face today with faith. Amen.",
+      "question": "Where can you choose faith over fear today?",
+      "video": "videos/be-strong.mp4"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Peace Be",
+      "reference": "John 14:27 (KJV)",
+      "verse": "Peace I leave with you, my peace I give unto you: not as the world giveth, give I unto you. Let not your heart be troubled, neither let it be afraid.",
+      "reflection": "After the bustle of Christmas, take a quiet moment to rest in the peace Jesus offers. You do not need to carry every worry into tomorrow.",
+      "prayer": "Lord Jesus, quiet my heart and help me receive Your peace. Teach me to share that peace with others. Amen.",
+      "question": "What is one worry you can place in God's hands today?",
+      "video": "videos/peace-be.mp4"
+    }
+  ]
 }
