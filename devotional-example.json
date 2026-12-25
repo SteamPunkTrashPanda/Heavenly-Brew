@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "devotionals": [
+    {
+      "date": "2027-01-01",
+      "title": "Be Still",
+      "reference": "Psalm 46:10",
+      "verse": "Be still, and know that I am God.",
+      "reflection": "Take a moment to rest and trust God with what you cannot control.",
+      "prayer": "Lord, help me find peace in Your presence. Amen.",
+      "question": "What is one worry I can surrender today?",
+      "video": "videos/be-still.mp4"
+    }
+  ]
+}
