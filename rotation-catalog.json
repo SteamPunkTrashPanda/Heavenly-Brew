@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "notes": "Approved file names and corresponding scripture themes; text matched by title, not audio verified. The duplicate legacy files peace-be.mp4 and be-still-alt.mp4 are excluded from rotation pending review, but the original dated entry is preserved.",
+  "fixedDevotionals": [
+    {
+      "date": "2026-12-25",
+      "title": "Be Strong",
+      "reference": "Joshua 1:9 (KJV)",
+      "verse": "Be strong and of a good courage; be not afraid, neither be thou dismayed: for the LORD thy God is with thee whithersoever thou goest.",
+      "reflection": "This Christmas, remember that you don't have to face life's challenges alone. God is with you. Take the next step with courage, even when the path is uncertain.",
+      "prayer": "Lord, thank You for Your presence. Give me courage and strength to face today with faith. Amen.",
+      "question": "Where can you choose faith over fear today?",
+      "video": "videos/be-strong.mp4"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Peace Be",
+      "reference": "John 14:27 (KJV)",
+      "verse": "Peace I leave with you, my peace I give unto you: not as the world giveth, give I unto you. Let not your heart be troubled, neither let it be afraid.",
+      "reflection": "After the bustle of Christmas, take a quiet moment to rest in the peace Jesus offers. You do not need to carry every worry into tomorrow.",
+      "prayer": "Lord Jesus, quiet my heart and help me receive Your peace. Teach me to share that peace with others. Amen.",
+      "question": "What is one worry you can place in God's hands today?",
+      "video": "videos/peace-be.mp4"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "The Lord Is My Light",
+      "reference": "Psalm 27:1 (KJV)",
+      "verse": "The LORD is my light and my salvation; whom shall I fear? the LORD is the strength of my life; of whom shall I be afraid?",
+      "reflection": "Even when the road ahead feels uncertain, God's light is not diminished by the darkness around you. Let His presence guide your next step.",
+      "prayer": "Lord, be my light today. Help me face uncertainty with trust in You. Amen.",
+      "question": "Where do you need God's light and guidance today?",
+      "video": "videos/lord-my-light.mp4"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Come to Me and Rest",
+      "reference": "Matthew 11:28 (KJV)",
+      "verse": "Come unto me, all ye that labour and are heavy laden, and I will give you rest.",
+      "reflection": "Jesus invites you to come as you are, with all your burdens and worries. Make room for rest and remember that you do not have to carry everything alone.",
+      "prayer": "Jesus, I bring my burdens to You. Grant me rest and renew my heart. Amen.",
+      "question": "What burden can you bring to Jesus today?",
+      "video": "videos/come-to-me-and-rest.mp4"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Be Still and Know",
+      "reference": "Psalm 46:10 (KJV)",
+      "verse": "Be still, and know that I am God: I will be exalted among the heathen, I will be exalted in the earth.",
+      "reflection": "Take a quiet moment away from the noise of the day. You do not need to solve everything at once. Be still and remember who God is.",
+      "prayer": "Father, quiet my thoughts and help me trust Your presence. Amen.",
+      "question": "How can you make room for a moment of stillness today?",
+      "video": "videos/be-still.mp4"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Strength Through Christ",
+      "reference": "Philippians 4:13 (KJV)",
+      "verse": "I can do all things through Christ which strengtheneth me.",
+      "reflection": "Paul found strength in Christ through both abundance and hardship. Whatever today brings, let Christ sustain you as you faithfully take the next step.",
+      "prayer": "Lord Jesus, strengthen me to meet today's joys and challenges with faith and contentment. Amen.",
+      "question": "Where do you need Christ's strength today?",
+      "video": "videos/strength-through-christ.mp4"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "This Is the Day the Lord Has Made",
+      "reference": "Psalm 118:24 (KJV)",
+      "verse": "This is the day which the LORD hath made; we will rejoice and be glad in it.",
+      "reflection": "As the year closes, pause to notice the gifts God has placed in this day. Give thanks for His faithfulness and look toward the new year with hope.",
+      "prayer": "Lord, thank You for this day and for Your faithfulness throughout the year. Fill my heart with gratitude and hope. Amen.",
+      "question": "What are you thankful for as this year comes to a close?",
+      "video": "videos/this-is-the-day.mp4"
+    }
+  ],
+  "clips": [
+    {
+      "category": "Hope",
+      "title": "All Things Work Together",
+      "reference": "Romans 8:28 (KJV)",
+      "verse": "And we know that all things work together for good to them that love God, to them who are the called according to his purpose.",
+      "reflection": "Not every circumstance is good, but God can work through our circumstances for His purposes. Begin again with hope, trusting Him even when the whole picture is hidden.",
+      "prayer": "Father, help me trust Your goodness when I cannot see the outcome. Amen.",
+      "question": "What uncertainty can you entrust to God?",
+      "video": "videos/HB-Hope-AllThingsWorkTogether-01.mp4"
+    },
+    {
+      "category": "Faith",
+      "title": "The Lord Is My Shepherd",
+      "reference": "Psalm 23:1 (KJV)",
+      "verse": "The LORD is my shepherd; I shall not want.",
+      "reflection": "A shepherd stays near the flock. Remember that God’s care is not measured by how much you accomplish today. Let His guidance be enough for the next step.",
+      "prayer": "Lord, lead me today and teach me to rest in Your care. Amen.",
+      "question": "Where do you need to follow God's guidance?",
+      "video": "videos/HB-Faith-TheLordIsMyShepherd-01.mp4"
+    },
+    {
+      "category": "Encouragement",
+      "title": "Fear Thou Not",
+      "reference": "Isaiah 41:10 (KJV)",
+      "verse": "Fear thou not; for I am with thee: be not dismayed; for I am thy God: I will strengthen thee; yea, I will help thee; yea, I will uphold thee with the right hand of my righteousness.",
+      "reflection": "Faith does not require pretending that fear is absent. Take one small, courageous step knowing God is present in the difficult moments as well as the easy ones.",
+      "prayer": "God, strengthen me when I feel afraid and help me remember Your presence. Amen.",
+      "question": "What small step of courage could you take today?",
+      "video": "videos/HB-Encouragement-FearThouNot-01.mp4"
+    },
+    {
+      "category": "Peace",
+      "title": "Be Still",
+      "reference": "Psalm 46:10 (KJV)",
+      "verse": "Be still, and know that I am God: I will be exalted among the heathen, I will be exalted in the earth.",
+      "reflection": "Before reaching for the next task, pause. Let a few quiet moments remind you that God remains faithful even when your plans are uncertain.",
+      "prayer": "Lord, settle my thoughts and remind me that You are God. Amen.",
+      "question": "How could you create a moment of quiet today?",
+      "video": "videos/HB-Peace-BeStill-01.mp4"
+    },
+    {
+      "category": "Gratitude",
+      "title": "This Is the Day",
+      "reference": "Psalm 118:24 (KJV)",
+      "verse": "This is the day which the LORD hath made; we will rejoice and be glad in it.",
+      "reflection": "Notice an ordinary blessing: a warm drink, a kind word or a chance to begin again. Gratitude can help you see God's gifts in the everyday.",
+      "prayer": "Thank You, Father, for this day and for the gifts I often overlook. Amen.",
+      "question": "What ordinary blessing can you give thanks for today?",
+      "video": "videos/HB-Gratitude-ThisIsTheDay-01.mp4"
+    },
+    {
+      "category": "Faith",
+      "title": "Light and Salvation",
+      "reference": "Psalm 27:1 (KJV)",
+      "verse": "The LORD is my light and my salvation; whom shall I fear? the LORD is the strength of my life; of whom shall I be afraid?",
+      "reflection": "A little light can make the next step clearer. You may not know every turn in the road, but you can ask God for wisdom and walk faithfully today.",
+      "prayer": "Lord, guide my choices and help me trust You through uncertainty. Amen.",
+      "question": "What decision could you bring to God in prayer?",
+      "video": "videos/HB-Faith-LightAndSalvation-01.mp4"
+    },
+    {
+      "category": "Encouragement",
+      "title": "All Things Through Christ",
+      "reference": "Philippians 4:13 (KJV)",
+      "verse": "I can do all things through Christ which strengtheneth me.",
+      "reflection": "Paul’s words point to strength in Christ through plenty and hardship. Ask for endurance, humility and contentment rather than expecting every challenge to disappear.",
+      "prayer": "Jesus, give me the strength to be faithful in whatever circumstances I face. Amen.",
+      "question": "Where could you practice patient perseverance today?",
+      "video": "videos/HB-Encouragement-AllThingsThroughChrist-01.mp4"
+    },
+    {
+      "category": "Peace",
+      "title": "Come Unto Me",
+      "reference": "Matthew 11:28 (KJV)",
+      "verse": "Come unto me, all ye that labour and are heavy laden, and I will give you rest.",
+      "reflection": "You do not need to earn a quiet moment with Jesus. Bring your burdens honestly, make room for rest and receive His invitation to come near.",
+      "prayer": "Jesus, help me put down what is weighing on my heart and find rest in You. Amen.",
+      "question": "What burden would you like to release in prayer?",
+      "video": "videos/HB-Peace-ComeUntoMe-01.mp4"
+    },
+    {
+      "category": "Encouragement",
+      "title": "Be Strong",
+      "reference": "Joshua 1:9 (KJV)",
+      "verse": "Be strong and of a good courage; be not afraid, neither be thou dismayed: for the LORD thy God is with thee whithersoever thou goest.",
+      "reflection": "God's promise of presence encouraged Joshua as he faced a difficult responsibility. When the next step feels uncertain, look to God for courage and take that step faithfully.",
+      "prayer": "Lord, thank You for Your presence. Give me courage and strength to face today with faith. Amen.",
+      "question": "Where can you choose faith over fear today?",
+      "video": "videos/be-strong.mp4"
+    },
+    {
+      "category": "Faith",
+      "title": "The Lord Is My Light",
+      "reference": "Psalm 27:1 (KJV)",
+      "verse": "The LORD is my light and my salvation; whom shall I fear? the LORD is the strength of my life; of whom shall I be afraid?",
+      "reflection": "Even when the road ahead feels uncertain, God's light is not diminished by the darkness around you. Let His presence guide your next step.",
+      "prayer": "Lord, be my light today. Help me face uncertainty with trust in You. Amen.",
+      "question": "Where do you need God's light and guidance today?",
+      "video": "videos/lord-my-light.mp4"
+    },
+    {
+      "category": "Peace",
+      "title": "Come to Me and Rest",
+      "reference": "Matthew 11:28 (KJV)",
+      "verse": "Come unto me, all ye that labour and are heavy laden, and I will give you rest.",
+      "reflection": "Jesus invites you to come as you are, with all your burdens and worries. Make room for rest and remember that you do not have to carry everything alone.",
+      "prayer": "Jesus, I bring my burdens to You. Grant me rest and renew my heart. Amen.",
+      "question": "What burden can you bring to Jesus today?",
+      "video": "videos/come-to-me-and-rest.mp4"
+    },
+    {
+      "category": "Peace",
+      "title": "Be Still and Know",
+      "reference": "Psalm 46:10 (KJV)",
+      "verse": "Be still, and know that I am God: I will be exalted among the heathen, I will be exalted in the earth.",
+      "reflection": "Take a quiet moment away from the noise of the day. You do not need to solve everything at once. Be still and remember who God is.",
+      "prayer": "Father, quiet my thoughts and help me trust Your presence. Amen.",
+      "question": "How can you make room for a moment of stillness today?",
+      "video": "videos/be-still.mp4"
+    },
+    {
+      "category": "Encouragement",
+      "title": "Strength Through Christ",
+      "reference": "Philippians 4:13 (KJV)",
+      "verse": "I can do all things through Christ which strengtheneth me.",
+      "reflection": "Paul found strength in Christ through both abundance and hardship. Whatever today brings, let Christ sustain you as you faithfully take the next step.",
+      "prayer": "Lord Jesus, strengthen me to meet today's joys and challenges with faith and contentment. Amen.",
+      "question": "Where do you need Christ's strength today?",
+      "video": "videos/strength-through-christ.mp4"
+    },
+    {
+      "category": "Gratitude",
+      "title": "This Is the Day the Lord Has Made",
+      "reference": "Psalm 118:24 (KJV)",
+      "verse": "This is the day which the LORD hath made; we will rejoice and be glad in it.",
+      "reflection": "Pause to notice the gifts God has placed in this day. Giving thanks helps us recognize His faithfulness in ordinary moments.",
+      "prayer": "Lord, thank You for this day and for Your faithfulness. Fill my heart with gratitude and hope. Amen.",
+      "question": "What are you thankful for today?",
+      "video": "videos/this-is-the-day.mp4"
+    }
+  ]
+}
+
